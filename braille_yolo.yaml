@@ -1,0 +1,6 @@
+names:
+- braille_cell
+nc: 1
+path: /home/StarOne01/brillie/yolo_dataset
+train: images/train
+val: images/val

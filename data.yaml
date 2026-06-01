@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 34
+names: ['0', '8', 'E', 'K', 'S', 'U', 'a', 'b', 'c', 'd', 'e', 'enie', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'lparen', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']
+
+roboflow:
+  workspace: edwin-hurtado
+  project: braille-iberoamericano-dataset
+  version: 9
+  license: ODbL v1.0
+  url: https://universe.roboflow.com/edwin-hurtado/braille-iberoamericano-dataset/dataset/9

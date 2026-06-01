@@ -1,0 +1,15 @@
+# --- Object Detection & Computer Vision ---
+ultralytics>=8.1.0
+opencv-python>=4.8.0
+
+# --- Deep Learning ---
+torch>=2.2.0
+torchvision>=0.17.0
+
+# --- Data Processing & Utilities ---
+pandas>=2.0.0
+PyYAML>=6.0.1
+
+# --- Mobile Export / Inference ---
+onnx>=1.15.0
+onnxruntime-gpu>=1.17.0
